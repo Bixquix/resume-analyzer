@@ -1,0 +1,88 @@
+# ========================
+# Environment files
+# ========================
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# ========================
+# Uploaded files
+# ========================
+uploads/
+media/
+backend/uploads/
+frontend/uploads/
+# Keep folder structure
+uploads/.gitkeep
+media/.gitkeep
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.db
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Django stuff:
+staticfiles/
+media/
+*.pot
+
+# ========================
+# Node / JavaScript
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ========================
+# Build outputs
+# ========================
+dist/
+build/
+public/
+frontend/build/
+frontend/node_modules/
+
+# React specific
+.cache/
+coverage/
+*.tsbuildinfo
+
+# ========================
+# OS / IDE files
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ========================
+# Misc
+# ========================
+logs/
+*.log
